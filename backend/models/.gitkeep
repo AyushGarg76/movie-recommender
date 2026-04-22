@@ -1,0 +1,3 @@
+# This file keeps the models/ directory tracked by git.
+# Trained .pkl artefacts are git-ignored (see root .gitignore).
+# Place movies.pkl and similarity.pkl here after running the training notebook.
